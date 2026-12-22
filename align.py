@@ -1,7 +1,7 @@
 import json
 import whisperx
 
-audio = whisperx.load_audio("elang.wav")
+audio = whisperx.load_audio("cheetah.wav")
 
 with open("narasi.txt", encoding="utf-8-sig") as f:
     teks = " ".join(f.read().split())
